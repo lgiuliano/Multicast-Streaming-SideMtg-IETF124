@@ -16,4 +16,4 @@ Multicast for ULL, in-venue live streaming at Aircast
 Sanjay Gupta/Craig Horobin, 15 min
 
 Open Discussion
-35 min
+60 min
